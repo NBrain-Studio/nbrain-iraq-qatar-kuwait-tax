@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use nbrain-iraq-qatar-kuwait-tax in healthcare, financial, or AI engineering systems, please cite it as below."
+title: "NBrain Qatar GTA Dhareeba, Kuwait MOF/KNET 3-Decimal KWD Fils & Iraq GCT Fiscal Compliance SDK"
+abstract: "Zero-dependency exact-Decimal tax, corporate withholding, stamp duty, and central-bank IBAN MOD-97 SDK & MCP server for Qatar (GTA Dhareeba QAR), Kuwait (MOF CIT/Zakat/KFAS/NLST & 3-decimal KWD Fils), and Iraq (GCT TIN, 3.3% WHT, 0.2% Stamp Duty & CBI IQ IBAN)."
+type: software
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+url: "https://nbra.in"
+repository-code: "https://github.com/NBrain-Studio/nbrain-iraq-qatar-kuwait-tax"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain (nbra.in)"
+keywords:
+  - qatar-dhareeba
+  - kuwait-kwd-fils
+  - iraq-gct-tax
+  - decimal-accounting
+  - mena-fintech
+  - mcp-server

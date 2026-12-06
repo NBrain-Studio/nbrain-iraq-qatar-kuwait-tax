@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-iraq-qatar-kuwait-tax"
+version = "1.0.0"
+description = "Qatar GTA Dhareeba, Kuwait MOF/KNET 3-Decimal KWD Fils & Iraq GCT Fiscal Compliance SDK & MCP Server"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
+dependencies = []
+
+[project.scripts]
+nbrain-iq-qa-kw = "nbrain_iraq_qatar_kuwait_tax.cli:main"
+nbrain-iq-qa-kw-mcp = "nbrain_iraq_qatar_kuwait_tax.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

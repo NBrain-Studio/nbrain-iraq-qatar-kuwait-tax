@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-iraq-qatar-kuwait-tax",
+  "description": "Qatar GTA Dhareeba, Kuwait KNET 3-decimal KWD Fils & Iraq GCT tax/WHT/IBAN Decimal MCP server",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-iraq-qatar-kuwait-tax",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/tools",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}
